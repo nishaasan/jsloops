@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //for each
+        //array.foreach(function(element, index,array))
+
+        let fruits = ["apple", "banana", "cherry"];
+        // fruits.forEach(function(i){
+        //     console.log(i); //apple, banana, cherry
+        // })
+        fruits.forEach(i =>{
+            console.log(i); //apple, banana, cherry
+        })
+        //example 2
+        fruits.forEach(function(i,index){
+            console.log(index + " : " + i); //0 : apple, 1 : banana, 2 : cherry
+        })
+
+        //example3
+        fruits.forEach(function(i,index,array){
+            array[index] = i + "juice";
+        })
+        console.log(fruits); 
+    </script>
+</body>
+</html>

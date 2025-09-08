@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+      //while loop  
+      let count = 0;//intialize
+
+      while (count < 5) {//condition
+        console.log("Count is:", count);//0 1 2 3 4
+        count++;//increment
+      }
+      console.log("==========")
+
+
+
+
+
+
+
+      //while loop with break
+      let i = 0;
+      while (true) {
+        if (i === 5) {
+          break;
+        }
+        console.log("Count is:", i);//0 1 2 3 4
+        i++;
+      }
+
+
+
+
+
+      //while with continue
+      let j = 0;
+      while (j < 10) {
+        j++;//1 2 3 4
+        if (j % 2 === 0) {
+          continue;
+        }
+        console.log("Count is:", j);
+      }
+    
+    </script>
+  </body>
+</html>
